@@ -1,0 +1,54 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body{
+    background: #153143;
+    color: #A7D4BD;
+}
+
+.card{
+    position: relative;
+    width: max-content;
+    cursor: pointer;
+    display: inline-block;
+    margin: 0px 100px;
+    text-transform: uppercase;
+}
+
+.card h2{
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    transition: 0.5s;
+}
+
+.card::after{
+    content: url(Hand.svg);
+    position: absolute;
+    right: -50px;
+    top: 50%;
+    transform: translateY(-50%);
+    transition: 0.5s;
+}
+
+.card:hover h2{
+    filter: contrast(2);
+    font-size: 32px;
+}
+
+.card:hover::after{
+    filter: contrast(2);
+    transform: scale(1.5) translateY(-25%);
+}
+
+.cards{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: max-content;
+}
